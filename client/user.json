@@ -1,0 +1,16 @@
+{
+    "message": "Login berhasil.",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJhZG1pbiIsInJvbGUiOiJwZWdhd2FpIiwicG9zaXNpIjoiYWRtaW4iLCJpYXQiOjE3NzMwNzE5MTQsImV4cCI6MTc3MzE1ODMxNH0.D0DZ8KIjw_z2fki5N9KzHIr_jWY3Qjw4TrzTEydPEFk",
+    "user": {
+        "user_id": 2,
+        "user_nama": "admin",
+        "user_username": "admin",
+        "user_foto": "http://127.0.0.1:8000/foto/profil.png",
+        "posisi": "admin",
+        "pembelian": 1,
+        "pergudangan": 1,
+        "pembayaran": 1,
+        "penjualan": 1,
+        "setting": 1
+    }
+}

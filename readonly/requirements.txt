@@ -1,0 +1,4 @@
+# Requirements for building EXE using PyInstaller
+# Install with: pip install -r requirements.txt
+
+pyinstaller>=5.0.0

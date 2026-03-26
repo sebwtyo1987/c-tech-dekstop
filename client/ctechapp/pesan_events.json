@@ -1,0 +1,61 @@
+[
+  {
+    "time": "2026-03-10 12:50:35",
+    "title": "Warning",
+    "body": "Server akan segera di-restart untuk maintenance.",
+    "payload": "{\"id\":4,\"active\":true,\"message\":\"Server akan segera di-restart untuk maintenance.\",\"type\":\"warning\"}",
+    "raw_response": {
+      "id": 4,
+      "active": true,
+      "message": "Server akan segera di-restart untuk maintenance.",
+      "type": "warning"
+    }
+  },
+  {
+    "time": "2026-03-09 23:03:55",
+    "title": "Warning",
+    "body": "tes SSE dari codex",
+    "payload": "{\"id\":3,\"active\":true,\"message\":\"tes SSE dari codex\",\"type\":\"warning\"}",
+    "raw_response": {
+      "id": 3,
+      "active": true,
+      "message": "tes SSE dari codex",
+      "type": "warning"
+    }
+  },
+  {
+    "time": "2026-03-07 12:45:54",
+    "title": "Warning",
+    "body": "Server akan segera di-restart untuk maintenance.segera test 1",
+    "payload": "{\"id\":2,\"active\":true,\"message\":\"Server akan segera di-restart untuk maintenance.segera test 1\",\"type\":\"warning\"}",
+    "raw_response": {
+      "id": 2,
+      "active": true,
+      "message": "Server akan segera di-restart untuk maintenance.segera test 1",
+      "type": "warning"
+    }
+  },
+  {
+    "time": "2026-03-07 11:24:02",
+    "title": "Warning",
+    "body": "Server akan segera di-restart untuk maintenance.",
+    "payload": "{\"id\":1,\"active\":true,\"message\":\"Server akan segera di-restart untuk maintenance.\",\"type\":\"warning\"}",
+    "raw_response": {
+      "id": 1,
+      "active": true,
+      "message": "Server akan segera di-restart untuk maintenance.",
+      "type": "warning"
+    }
+  },
+  {
+    "time": "2026-03-07 11:21:20",
+    "title": "Warning",
+    "body": "tambahan barang satu",
+    "payload": "{\"active\":true,\"message\":\"tambahan barang satu\",\"type\":\"warning\"}",
+    "raw_response": {
+      "active": true,
+      "message": "tambahan barang satu",
+      "type": "warning"
+    }
+  }
+]

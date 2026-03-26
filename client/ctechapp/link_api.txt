@@ -1,0 +1,165 @@
+CATATAN LINK API ENDPOINT
+Project: adminsdk
+
+Base URL (sesuaikan):
+- HTTP  : http://localhost:8888
+- HTTP2 : http://localhost:8000
+- HTTPS : https://localhost:8443
+- HTTPS2: https://localhost:9000
+
+WEB / NON-API
+- GET /
+- GET /toast
+- GET /test
+- POST /pesan
+- POST /fcm/
+
+STATIC FILE
+- /images/*
+- /qrcode/*
+- /barcode/*
+- /foto/*
+
+API USERS (/api/users)
+- GET /
+- POST /login
+- GET /verifikasi
+- POST /logout
+- POST /reset-request
+- POST /reset-password
+- POST /forgot-password
+- POST /register
+
+API PRODUK (/api/produk)
+- GET /semua
+- GET /
+- GET /search
+- GET /:id
+- POST /
+- PUT /:id
+- DELETE /:id
+
+API KATEGORI (/api/kategori)
+- GET /
+- GET /search
+- GET /:id
+- POST /
+- PUT /:id
+- DELETE /:id
+
+API PESANAN (/api/pesanan)
+- GET /
+- GET /user/:id
+- GET /:nomor
+- POST /
+- PUT /:nomor
+- DELETE /:nomor
+
+API PENJUALAN (/api/penjualan)
+- GET /
+- GET /:id
+- POST /
+- PUT /:id
+- DELETE /:id
+
+API CUSTOMER (/api/customer)
+- GET /
+- GET /search
+- GET /:id
+- POST /
+- PUT /:id
+- DELETE /:id
+
+API PESAN (/api/pesan)
+- POST /
+- GET /
+- GET /:id
+- PUT /:id
+- DELETE /:id
+
+API SUPLIER (/api/suplier)
+- POST /
+- GET /search
+- GET /
+- GET /:id
+- PUT /:id
+- DELETE /:id
+
+API PEMBELIAN (/api/pembelian)
+- POST /
+- GET /
+- GET /:id
+- PUT /:id
+- DELETE /:id
+
+API PPN (/api/ppn)
+- POST /
+- GET /
+- GET /:id
+- PUT /:id
+- DELETE /:id
+
+API RETUR (/api/retur)
+- GET /
+- GET /search
+- GET /:id
+- POST /
+- DELETE /:id
+
+API GUDANG (/api/gudang)
+- GET /
+- GET /:id
+- POST /register
+- POST /login
+- PUT /:id
+- DELETE /:id
+
+API KASIR (/api/kasir)
+- GET /
+- GET /:id
+- POST /register
+- POST /login
+- PUT /:id
+- DELETE /:id
+
+API PEGAWAI (/api/pegawai)
+- GET /
+- GET /:id
+- POST /register
+- POST /login
+- PUT /:id
+- DELETE /:id
+
+API SALESMAN (/api/salesman)
+- GET /
+- GET /search
+- GET /:id
+- POST /register
+- POST /login
+- PUT /:id
+- PUT /ubah-password/:id
+- DELETE /:id
+
+API LAPORAN (/api/laporan)
+- GET /penjualan
+- GET /pembelian
+- GET /labarugi
+- GET /penjualan/harian
+- GET /penjualan/bulanan
+- GET /penjualan/tahunan
+- GET /pembelian/harian
+- GET /pembelian/bulanan
+- GET /pembelian/tahunan
+- GET /stok
+- GET /modal
+
+API PERUSAHAAN (/api/perusahaan)
+- GET /
+- PUT /
+
+API UPDATE (/api)
+- GET /events
+- POST /notifications
+- GET /updates/list
+- GET /updates/download/:filename
+- GET /updates/check

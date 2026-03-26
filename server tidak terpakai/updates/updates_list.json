@@ -1,0 +1,23 @@
+{
+  "latest_version": "1.0.2",
+  "release_date": "2026-02-25",
+  "description": "Update file untuk aplikasi",
+  "updates": [
+    {
+      "file": "app.exe",
+      "destination": "app.exe",
+      "description": "Aplikasi utama -hilangkan console",
+      "version": "1.0.2",
+      "size": 0,
+      "hash": ""
+    },
+    {
+      "file": "config.json",
+      "destination": "config.json",
+      "description": "File konfigurasi - update setting",
+      "version": "1.0.2",
+      "size": 0,
+      "hash": ""
+    }
+  ]
+}

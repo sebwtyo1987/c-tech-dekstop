@@ -1,0 +1,298 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         QUICK REFERENCE CHEAT SHEET                           ║
+║                   Update Manager v2.0 - Build Ready Edition                   ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+
+🎯 ESSENTIAL COMMANDS
+═════════════════════════════════════════════════════════════════════════════════
+
+# Install PyInstaller (1x only)
+pip install pyinstaller
+
+# Build EXE (Windows)
+cd aplikasi
+build_exe.bat
+
+# Build EXE (Linux/Mac)
+cd aplikasi
+bash build_exe.sh
+
+# Run Server
+.\server\dist\server\server.exe
+
+# Run Client (new terminal)
+.\client\dist\client\client.exe
+
+
+📁 FILES TO EDIT
+═════════════════════════════════════════════════════════════════════════════════
+
+When adding updates:
+1. server/updates/updates_list.json     ← File list
+2. client/client_config.json            ← Destination paths
+
+
+📝 FILE FORMATS
+═════════════════════════════════════════════════════════════════════════════════
+
+SERVER CONFIG (updates_list.json):
+{
+  "latest_version": "1.0.1",
+  "updates": [
+    {
+      "file": "app.py",
+      "description": "Description here",
+      "version": "1.0.1"
+    }
+  ]
+}
+
+CLIENT CONFIG (client_config.json):
+{
+  "server_url": "http://localhost:5000",
+  "latest_version": "1.0.1",
+  "updates": [
+    {
+      "file": "app.py",
+      "destination": "C:\\path\\to\\app.py"
+    }
+  ]
+}
+
+
+📂 FOLDER STRUCTURE
+═════════════════════════════════════════════════════════════════════════════════
+
+aplikasi/
+├─ server/
+│   ├─ server.py
+│   ├─ updates/
+│   │   ├─ updates_list.json ← EDIT
+│   │   └─ [files to update]
+│   └─ dist/server/
+│       └─ server.exe ← RUN
+│
+├─ client/
+│   ├─ client.py
+│   ├─ client_config.json ← EDIT
+│   └─ dist/client/
+│       └─ client.exe ← RUN
+│
+├─ app/
+│   └─ [target application files]
+│
+└─ build_exe.bat ← RUN TO BUILD
+
+
+🔄 WORKFLOW
+═════════════════════════════════════════════════════════════════════════════════
+
+1. EDIT      → server/updates/ files
+2. CONFIG    → Update 2 JSON files
+3. BUILD     → build_exe.bat
+4. TEST      → Run .exe files
+5. DEPLOY    → Distribute to users
+6. MAINTAIN  → Auto-updates via server
+
+
+🚀 FROM ZERO TO DEPLOYMENT
+═════════════════════════════════════════════════════════════════════════════════
+
+# 1. Setup
+pip install pyinstaller
+
+# 2. Arrange files
+copy app.py → server/updates/
+copy config.json → server/updates/
+
+# 3. Configure
+Edit server/updates/updates_list.json
+Edit client/client_config.json
+
+# 4. Build
+build_exe.bat
+
+# 5. Distribution
+→ server\dist\server\ → server machine
+→ client\dist\client\ → client machine
+
+# 6. Deploy
+Terminal 1: server\dist\server\server.exe
+Terminal 2: client\dist\client\client.exe
+
+# 7. Update
+User menu #3: Automatic update
+
+
+📊 COMPARISON
+═════════════════════════════════════════════════════════════════════════════════
+
+Aspect              .PY         .EXE
+─────────────────────────────────────────
+Python needed       YES         NO ✓
+Setup time          20+ min     1 min ✓
+File size           50KB        ~12MB
+Distribution        Source      Binary ✓
+User skill          High        None ✓
+Professional        No          YES ✓
+Security            Exposed     Protected ✓
+
+
+⚙️ CONFIGURATION EXAMPLES
+═════════════════════════════════════════════════════════════════════════════════
+
+Example 1: Single File Update
+
+updates_list.json:
+{
+  "latest_version": "1.0.1",
+  "updates": [
+    {"file": "app.py", "description": "Bug fix"}
+  ]
+}
+
+client_config.json:
+{
+  "latest_version": "1.0.1",
+  "updates": [
+    {"file": "app.py", "destination": "C:\\path\\app.py"}
+  ]
+}
+
+
+Example 2: Multi File Update
+
+updates_list.json:
+{
+  "latest_version": "1.0.2",
+  "updates": [
+    {"file": "app.py", "description": "App update"},
+    {"file": "config.json", "description": "Config update"},
+    {"file": "data.json", "description": "Data update"}
+  ]
+}
+
+client_config.json:
+{
+  "latest_version": "1.0.2",
+  "updates": [
+    {"file": "app.py", "destination": "C:\\path\\app.py"},
+    {"file": "config.json", "destination": "C:\\path\\config.json"},
+    {"file": "data.json", "destination": "C:\\path\\data.json"}
+  ]
+}
+
+
+🐛 QUICK FIXES
+═════════════════════════════════════════════════════════════════════════════════
+
+Problem                    Solution
+─────────────────────────────────────────────────────
+PyInstaller not found     pip install pyinstaller
+Build fails               Delete dist/ & build/
+Can't connect            Check server running
+File not updating         Check JSON format
+.exe won't run            Check updates/updates_list.json
+
+
+📍 IMPORTANT PATHS
+═════════════════════════════════════════════════════════════════════════════════
+
+Development Base:
+C:\Users\server\Desktop\python\aplikasi\
+
+Update Files Location:
+aplikasi\server\updates\
+
+Server Config:
+aplikasi\server\updates\updates_list.json
+
+Client Config:
+aplikasi\client\client_config.json
+
+Built Executable (Server):
+aplikasi\server\dist\server\server.exe
+
+Built Executable (Client):
+aplikasi\client\dist\client\client.exe
+
+
+✅ CHECKLIST: BUILD & DEPLOY
+═════════════════════════════════════════════════════════════════════════════════
+
+Before Build:
+  [ ] PyInstaller installed
+  [ ] Update files in server/updates/
+  [ ] Server config updated
+  [ ] Client config updated
+  [ ] No running .exe processes
+
+Build:
+  [ ] cd aplikasi
+  [ ] build_exe.bat
+  [ ] Wait for completion
+  [ ] Check for errors
+
+After Build:
+  [ ] server.exe exists (~12MB)
+  [ ] client.exe exists (~12MB)
+  [ ] Both runnable
+
+Deployment:
+  [ ] Copy server.exe to server machine
+  [ ] Copy client.exe to client machine
+  [ ] Update client config if needed
+  [ ] Test on clean machine (no Python)
+
+
+🎯 TYPICAL USE CASE
+═════════════════════════════════════════════════════════════════════════════════
+
+# Day 1: Setup
+pip install pyinstaller
+
+# Day 1: Initial Build
+build_exe.bat
+
+# Day X: New Update
+# 1. Edit app.py in server/updates/
+# 2. Edit updates_list.json
+# 3. Edit client_config.json
+# 4. build_exe.bat
+# 5. Distribute new executables
+
+# User Perspective:
+# 1. Download app.exe
+# 2. Run app.exe
+# 3. Menu: Choose option 3
+# 4. Automatic update!
+
+
+📈 SCALABILITY
+═════════════════════════════════════════════════════════════════════════════════
+
+Small (1 developer):
+└─ Single aplikasi/
+   └─ Manual build_exe.bat
+
+Medium (3-5 developers):
+└─ Version control (GitHub)
+   └─ PR for updates
+   └─ build_exe.bat on release
+
+Large (10+ developers):
+└─ CI/CD Pipeline (GitHub Actions)
+   └─ Auto-build on commit
+   └─ Auto-deploy to staging
+   └─ Manual promote to production
+
+
+═════════════════════════════════════════════════════════════════════════════════
+
+                    CHEAT SHEET VERSION 1.0.0
+                    
+                  Created: 25 Februari 2026
+                  Status: ✅ READY TO USE
+
+═════════════════════════════════════════════════════════════════════════════════
